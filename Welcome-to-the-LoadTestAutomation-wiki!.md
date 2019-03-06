@@ -6,7 +6,7 @@
 * Navigate to CIC page, add the 'packaging_Skills' badge to all the skills (if it is not added already).
 * Filter all unmanaged skills and check if they were load tested earlier.
 * If the skill wasn't load tested previously or had failed the load test, then write the corresponding skill ID to the output text file.
-* To each entry in the output file, append the skill version i.e. 'live' and the skill locale that will targeted for load test e.g. 'en-US'
+* To each entry in the output file, append the skill version i.e. 'live' and the skill locale that will be targeted for load test e.g. 'en-US'
 
 **Note:**
 This is currently under development and ETA for first roll-out is 14/03/2019.
