@@ -1,5 +1,5 @@
 
-**Objective**: Being part of Alexa 3p Skills Certification Team, we have to load test a list marketing skills on a weekly basis. In order to do that we have to prepare an input file based on the raw data file provided by the pre-marketing teams. This is a redundant and time consuming task and to overcome this I came up with the idea to automate the entire process of creating the input file for the load test console.
+**Objective**: Being part of Alexa IN-managed Skills Certification Team, we have to load test a list marketing skills on a weekly basis. In order to do that we have to prepare an output file based on the raw data file provided by the pre-marketing teams. This is a redundant and time consuming task and to overcome this I came up with the idea to automate the entire process of creating the input file for the load test console.
 
 **Scope for the version-1 of the script:**
 * Fetch the list of skill IDs from the raw data file provided.
